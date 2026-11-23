@@ -18,6 +18,7 @@ Every week I write down what I worked on, what I learned, the problems I ran int
 | [Week 6](diary/week-06.md) | 26 Oct - 1 Nov |
 | [Week 7](diary/week-07.md) | 2 Nov - 8 Nov |
 | [Week 8](diary/week-08.md) | 9 Nov - 15 Nov |
+| [Week 9](diary/week-09.md) | 16 Nov - 22 Nov |
 
 ## Author
 
